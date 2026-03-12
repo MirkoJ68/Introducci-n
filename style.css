@@ -1,0 +1,62 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f1f3f4;
+    display:flex;
+    height:100vh;
+}
+
+.lista{
+    width:220px;
+    background:white;
+    border-right:1px solid #ddd;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.lista div{
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.lista div:hover{
+    background:#e8f0fe;
+}
+
+.cosas{
+    flex:1;
+    padding:30px;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+
+.curso-card{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    width:250px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    transition:0.2s;
+}
+
+.curso-card:hover{
+    transform:translateY(-4px);
+}
+
+.cursos-container{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
